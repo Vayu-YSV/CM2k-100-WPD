@@ -1,0 +1,131 @@
+<html>
+
+<head>
+    <title>
+        Exp 15
+    </title>
+    <style>
+        body {
+            background-image: url("g2.jpg");
+            background-repeat: no-repeat ;
+            background-size: cover ;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            width: 20%;
+            margin-left: 25%;
+            margin-right: 20%;
+        }
+
+        .container {
+            background-color:burlywood;
+            filter: blur(10%);
+            
+            width: 220%;
+            height: fit-content;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        .container hr {
+           align-self: center;
+           width: 90%;             /* Must be 100% to show in a flex column */
+           border: none;            /* Remove default 3D border */
+           border-top: 1px solid black; /* Set your desired color and thickness */
+           margin: 10px 0;          /* Add spacing */
+        }
+
+        .apps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            padding: 30px;
+            padding-bottom: 1px;
+            gap: 30px;
+        }
+
+        .img {
+            transition: transform 0.3s ease;
+            border-radius: 22px;
+            opacity: 100%;
+        }
+
+        .img:hover {
+            transform: scale(1.2);
+            
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Top 9 popular Social media apps</h1>
+        <hr>
+        <div class="apps">
+            <div class="Facebook">
+                <a href="https://www.facebook.com/">
+                    <img class="img" ; src="facebook.JPG" ; alt="Facebook" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>Facebook</P>
+            </div>
+            <div class="Instagram">
+                <a href="https://www.instagram.com">
+                    <img class="img" ; src="instagram.jpg" ; alt="Instagram" ; height="100px" ; width="100px"
+                        border-radius="5%">
+                </a>
+                <P>Instagram</P>
+            </div>
+            <div class="x">
+                <a href="https://twitter.com/">
+                    <img class="img" ; src="x.jpg"  ; alt="Twitter/ X" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>Twitter/ X</P>
+            </div>
+            <div class="whatsapp">
+                <a href="https://www.whatsapp.com/">
+                    <img class="img" ; src="whatsapp.jpg" ; alt="Whatsapp" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>Whatsapp</P>
+            </div>
+            <div class="youtube">
+                <a href="https://www.youtube.com/">
+                    <img class="img" ; src="youtube.jpg" ; alt="Youtube" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>Youtube</P>
+            </div>
+            <div class="snapchat">
+                <a href="https://www.snapchat.com/">
+                    <img class="img" ; src="snapchat.jpg" ; alt="Snapchat" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>Snapchat</P>
+            </div>
+            <div class="linkedin">
+                <a href="https://www.linkedin.com/">
+                    <img class="img" ; src="linkedin.jpg" ; alt="LinkedIn" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>LinkedIn</P>
+            </div>
+            <div class="pinterest">
+                <a
+                    href="https://www.pinterest.com/">
+                    <img class="img" ; src="pinterest.jpg" ; alt="Pinterest" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>Pinterest</P>
+            </div>
+            <div class="https://www.reddit.com/">
+                <a href="">
+                    <img class="img" ; src="reddit.png" ; alt="Reddit" ; height="100px" ; width="100px"></img>
+                </a>
+                <P>Reddit</P>
+            </div>
+            
+        </div>
+
+    </div>
+</body>
+
+</html>
+ 
